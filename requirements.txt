@@ -1,0 +1,11 @@
+jupyterlab
+numpy
+scipy
+matplotlib
+xarray
+netCDF4
+cartopy
+geopandas
+regionmask
+numba
+statsmodels
